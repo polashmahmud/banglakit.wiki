@@ -1,7 +1,3 @@
-## **Number Conversion**
-
----
-
 ### **`convertToBanglaNumber()`**
 
 Converts English numbers (digits) or strings containing numbers into **Bangla (Bengali)** digits.
