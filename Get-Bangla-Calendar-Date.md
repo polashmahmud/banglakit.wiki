@@ -1,5 +1,3 @@
-# getBanglaCalendarDate()
-
 The `getBanglaCalendarDate` function returns the **current Bangla (Bengali) calendar date** as a **fully formatted sentence**.  
 Example output: `৮ কার্তিক ১৪৩২ বঙ্গাব্দ`
 
