@@ -1,5 +1,3 @@
-# Bangla Year Utilities
-
 This module provides utilities for calculating and converting **Bangla (Bengali) years** based on the Gregorian calendar.  
 The Bangla New Year starts on **April 14** every year.
 
