@@ -1,5 +1,3 @@
-# Get Formatted Bangla Date
-
 The `getFormattedBanglaDate` function returns the **current date in Bangla**, following a customizable format pattern — similar to how libraries like **Moment.js** or **Day.js** handle date formatting.  
 
 It automatically converts English numbers and month/day names into Bangla.
